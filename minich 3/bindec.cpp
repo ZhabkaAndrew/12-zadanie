@@ -1,4 +1,4 @@
-#include "bindec.h"
+﻿#include "bindec.h"
 #include <algorithm>
 long long binToDec(std::string bin) {
     long long dec = 0;
