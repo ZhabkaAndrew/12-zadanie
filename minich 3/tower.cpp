@@ -3,6 +3,7 @@
 #include <string>
 #include <clocale>
 #include "bindec.h"
+#include "timer.h"
 
 int main() {
 	SetConsoleCP(1251);
@@ -11,6 +12,7 @@ int main() {
 	while (c != '6') {
 		std::cout << "\nВыберите пункт меню:\n"
 			<< " 1. Перевод числа из двоичной системы в десятичную и обратно.\n"
+			<< " 3. Таймер.\n"
 			<< " 6. Выход.\n> ";
 		std::cin >> c;
 		switch (c) {
@@ -36,6 +38,10 @@ int main() {
 			else {
 				std::cout << "Вы ввели неправильный пункт меню\n";
 			}
+			break;
+		}
+		case '3': {
+			startTimer();
 			break;
 		}
 		case '6':
