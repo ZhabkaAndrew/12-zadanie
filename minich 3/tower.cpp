@@ -2,8 +2,10 @@
 #include <windows.h>  
 #include <string>
 #include <clocale>
+
 #include "bindec.h"
 #include "timer.h"
+#include "clock.h"
 
 int main() {
 	SetConsoleCP(1251);
@@ -13,6 +15,7 @@ int main() {
 		std::cout << "\nВыберите пункт меню:\n"
 			<< " 1. Перевод числа из двоичной системы в десятичную и обратно.\n"
 			<< " 3. Таймер.\n"
+			<< " 2. Часы (вывод текущего времени).\n"
 			<< " 6. Выход.\n> ";
 		std::cin >> c;
 		switch (c) {
@@ -42,6 +45,8 @@ int main() {
 		}
 		case '3': {
 			startTimer();
+		case '2': {
+			runClock();
 			break;
 		}
 		case '6':
